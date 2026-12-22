@@ -1,0 +1,13 @@
+import numpy as np
+print(np.__version__)
+
+import numpy as np
+print(np.array([4,5,6]))
+
+import numpy as np
+a1=np.array([1,2,3,4,5])
+print(a1.size)
+
+import numpy as np
+marks=np.array([68,78,98,89,87,75,78,79])
+print(marks)
